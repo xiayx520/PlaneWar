@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="灰机大战.cpp">
+    <ClCompile Include="PlaneWar.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
